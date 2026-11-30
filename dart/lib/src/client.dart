@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/naicslookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [code] - One NAICS code, or several separated by commas (up to 10 on Free, 500 on paid plans) [maxLength: 4000]
-/// * [search] - Keywords to search titles, index terms and descriptions [maxLength: 200]
+/// * [code] - One NAICS code, or several separated by commas (up to 10 on Free, 500 on paid plans). NAICS 2017 codes retired in 2022 come back under retired with their replacements [maxLength: 4000]
+/// * [search] - Keywords to search titles, index terms and descriptions. Plain-language terms are understood too: online store or ecommerce, SaaS, IT consulting, and occupations such as plumber or electrician [maxLength: 200]
 /// * [level] - Only return codes at this level when searching (2 to 6 digits)
 /// * [details] - Include index terms, cross-references and the NAICS 2017 concordance
 /// * [limit] - Maximum search results (1-50) [min: 1, max: 50]
