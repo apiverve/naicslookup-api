@@ -11,13 +11,13 @@ namespace APIVerve.API.NAICSLookup
     public class NAICSLookupQueryOptions
     {
         /// <summary>
-        /// One NAICS code, or several separated by commas (up to 10 on Free, 500 on paid plans)
+        /// One NAICS code, or several separated by commas (up to 10 on Free, 500 on paid plans). NAICS 2017 codes retired in 2022 come back under retired with their replacements
         /// </summary>
         [JsonProperty("code")]
         public string Code { get; set; }
 
         /// <summary>
-        /// Keywords to search titles, index terms and descriptions
+        /// Keywords to search titles, index terms and descriptions. Plain-language terms are understood too: online store or ecommerce, SaaS, IT consulting, and occupations such as plumber or electrician
         /// </summary>
         [JsonProperty("search")]
         public string Search { get; set; }
