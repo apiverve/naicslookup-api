@@ -53,7 +53,7 @@ final _formatPatterns = {
 /// * [search] - Keywords to search titles, index terms and descriptions. Plain-language terms are understood too: online store or ecommerce, SaaS, IT consulting, and occupations such as plumber or electrician [maxLength: 200]
 /// * [level] - Only return codes at this level when searching (2 to 6 digits)
 /// * [details] - Include index terms, cross-references and the NAICS 2017 concordance
-/// * [limit] - Maximum search results (1-50) [min: 1, max: 50]
+/// * [limit] - Maximum search results (1-50); free plans get up to 10 [min: 1, max: 50]
 class NaicslookupClient {
   final String apiKey;
   final String baseUrl;
