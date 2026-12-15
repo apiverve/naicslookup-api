@@ -35,7 +35,7 @@ namespace APIVerve.API.NAICSLookup
         public bool? Details { get; set; }
 
         /// <summary>
-        /// Maximum search results (1-50)
+        /// Maximum search results (1-50); free plans get up to 10
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
